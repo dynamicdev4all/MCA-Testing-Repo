@@ -1,13 +1,13 @@
 public class Car {
     // Class members or instance variables
-    String brandName;
+    String BrandName;
     String carName;
     String _fuelType;
     static Car obj = null;
 
     // constructor
     private Car(String brandname, String carName, String fuelType) {
-        brandName = brandname;
+        BrandName = brandname;
         this.carName = carName;
         _fuelType = fuelType;
     }
